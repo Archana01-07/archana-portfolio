@@ -1,4 +1,4 @@
-# Archana SR — Product Design Portfolio
+# Archana SR - Product Design Portfolio
 
 A responsive React + Vite portfolio website.
 
